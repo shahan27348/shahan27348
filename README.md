@@ -1,10 +1,9 @@
 # 💫 About Me:
-MERN stack projects & full-stack web apps
-Innovative web applications, SaaS platforms, and modern UI/UX solutions
-Advanced React.js patterns, Next.js optimizations, or database scaling
-TypeScript best practices, Tailwind + Shadcn UI patterns
-MERN stack development, APIs, database design, or building interactive web interfaces
-I love combining clean code with sleek design for production-ready apps
+Hello! I'm Shahan, a Full Stack Developer based in Lahore, Pakistan with a passion for creating intuitive, dynamic user experiences.
+
+Fast-forward to today, and I've had the privilege of working at a start-up. My main focus these days is building accessible, inclusive products and digital experiences at Ichonic for a variety of clients. I'm currently open to work and available to take on new projects — feel free to reach out!
+
+I'm a firm believer in continuous learning and I'm always on the lookout for new technologies and frameworks to explore. When I'm not at Work, I'm usually exploring the city, playing COD 4 or PUBG Mobile, trying new restaurants, and sometimes just relaxing.
 
 
 ## 🌐 Socials:
