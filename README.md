@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="shahan27348's GitHub profile" src="dark_mode.svg" />
-</picture>
+</picture> 
 # 💫 About Me:
 Hello! I'm Shahan, a Full Stack Developer based in Lahore, Pakistan with a passion for creating intuitive, dynamic user experiences.
 
